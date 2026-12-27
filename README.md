@@ -35,4 +35,4 @@ architecture principles, dependency injection, and unit testing.
 - Dependency injection
 - Repository pattern
 - Immutability
-- Unit testing with JUnit
+- Unit testing
