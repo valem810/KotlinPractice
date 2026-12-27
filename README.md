@@ -5,21 +5,6 @@
 A mini project created to improve my Kotlin skills by practicing
 architecture principles, dependency injection, and unit testing.
 
-## Project Structure
-
-```text
-architecture/
-├── domain/
-│   ├── Task.kt
-│   ├── TaskRepository.kt
-│   └── CompleteTaskUseCase.kt
-└── data/
-    └── InMemoryTaskRepository.kt
-
-test/
-└── CompleteTaskUseCaseTest.kt
-```
-
 ## Components
 
 ### Domain Layer
